@@ -1,0 +1,15 @@
+# Lua language server / formatter local files
+.luarc.json
+.stylua.toml.local
+
+# Spell files (binary, regenerated locally)
+spell/*.add.spl
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*.swo
+tags
+
+# Local-only overrides (if you use a gitignored personal file)
+lua/config/local.lua

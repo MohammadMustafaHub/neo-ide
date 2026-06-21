@@ -1,0 +1,1 @@
+-- vim.keymap.set("<leader>e", "<CMD>Oil<CR>", { desc = "Open parent directory" })
